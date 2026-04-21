@@ -1,6 +1,19 @@
 # HRizard
 
-Internal HR compensation analytics chatbot. Ask natural-language questions about salary data; get back structured tables, charts, and insights.
+HRizard is an internal compensation analytics tool that lets HR professionals query salary survey data through natural language — no SQL, no spreadsheets. Ask a question, get back a structured answer with a data table, chart, and key insights, all in one view.
+
+The underlying dataset covers ~11,000 role × location combinations across a 7-tier job hierarchy (module → function → area → focus → category → level → code), with percentile breakdowns (P25, P50, P75, P90) for base salary, total cash, and total compensation across both the current and prior fiscal year.
+
+**What you can ask:**
+- *"What is the P75 base salary for Engineering at the Career level?"*
+- *"Compare Finance vs. Operations in Total Compensation across Directors."*
+- *"Show me year-over-year base salary movement for Marketing Managers."*
+- *"Generate pay bands for Data Science at the Senior Expert level with a 50% spread."*
+- *"Search for Machine Learning roles and show me their P50 salaries."*
+
+Answers are rendered in a four-panel dashboard: conversation on the left, data table top-right, chart bottom-center, and insights bottom-right. Follow-up question suggestions appear below each response.
+
+---
 
 ## Setup
 
